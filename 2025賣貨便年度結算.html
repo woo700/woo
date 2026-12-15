@@ -2,8 +2,8 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<title>2025 年度花費回顧</title>
-<meta name="claude:search" content="2025 年度花費回顧（7–12 月），限時動態風格的全螢幕直式故事頁。點右側下一頁、左側上一頁，按住可暫停，並有轉場動畫。分別統計自己買與送人的花費：單筆最高、消費最密集的一天、每月消費走勢與單月購買數量複合圖、角色或送禮對象排行、商品類別、運費最多的月份。">
+<title>2025 賣貨便年度結算</title>
+<meta name="claude:search" content="2025 賣貨便年度結算（7–12 月），限時動態風格的全螢幕直式故事頁。點右側下一頁、左側上一頁，按住可暫停，並有轉場動畫。分別統計自己買與送人的花費：單筆最高、消費最密集的一天、每月消費走勢與單月購買數量複合圖、角色或送禮對象排行、商品類別、運費最多的月份。">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -109,7 +109,7 @@ function group(k){
  mk('<h2>最愛的商品類別</h2>'+bars(d.cats,1)),
  mk('<h2>運費最多的月份</h2><div class="mid">共 $'+cu(d.ship)+'</div><div style="margin-top:12px">'+bars(sm)+'</div><div class="hint">最常交易：'+d.plats.slice(0,2).map(x=>E(x[0])).join("、")+'</div>')];
 }
-const S=[{bg:"linear-gradient(160deg,#7c3aed,#ec4899 60%,#f59e0b)",h:'<div class="kk">YEAR IN REVIEW · 7–12月</div><h1>2025</h1><h2>年度花費回顧</h2><div class="hint">點右側下一頁，左側回上一頁<br>按住可暫停</div>'},
+const S=[{bg:"linear-gradient(160deg,#7c3aed,#ec4899 60%,#f59e0b)",h:'<div class="kk">YEAR IN REVIEW · 7–12月</div><h1>2025</h1><h2>賣貨便年度結算</h2><div class="hint">點右側下一頁，左側回上一頁<br>按住可暫停</div>'},
  ...group("self"),...group("gift"),
  {bg:"linear-gradient(160deg,#111827,#7c3aed)",h:'<div class="kk">THE END</div><h2>2025 一共花了</h2><div class="big">？</div><div class="chips"><span>自己買 ？</span><span>送人 ？</span></div><div class="hint">點一下重新播放</div>'}];
 const st=document.getElementById("st"),pb=document.getElementById("pb");
