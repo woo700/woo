@@ -108,7 +108,7 @@ function group(k){
  mk('<h2>最愛的商品類別</h2>'+bars(d.cats,1)),
  mk('<h2>運費最多的月份</h2><div class="mid">共 $'+cu(d.ship)+'</div><div style="margin-top:12px">'+bars(sm)+'</div><div class="hint">最常交易：'+d.plats.slice(0,2).map(x=>E(x[0])).join("、")+'</div>')];
 }
-const S=[{bg:"linear-gradient(160deg,#7c3aed,#ec4899 60%,#f59e0b)",h:'<div class="kk">YEAR IN REVIEW</div><h1>2026</h1><h2>年度花費回顧</h2><div class="hint">點右側下一頁，左側回上一頁<br>按住可暫停</div>'},
+const S=[{bg:"linear-gradient(160deg,#7c3aed,#ec4899 60%,#f59e0b)",h:'<div class="kk">YEAR IN REVIEW</div><h1>2026</h1><h2>賣貨便年度結算</h2><div class="hint">點右側下一頁，左側回上一頁<br>按住可暫停</div>'},
  ...group("self"),...group("gift"),
  {bg:"linear-gradient(160deg,#111827,#7c3aed)",h:'<div class="kk">THE END</div><h2>2026 一共花了</h2><div class="big">？</div><div class="chips"><span>自己買 ？</span><span>送人 ？</span></div><div class="hint">點一下重新播放</div>'}];
 const st=document.getElementById("st"),pb=document.getElementById("pb");
