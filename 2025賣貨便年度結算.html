@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>2025 年度花費回顧</title>
+<meta name="claude:search" content="2025 年度花費回顧（7–12 月），限時動態風格的全螢幕直式故事頁。點右側下一頁、左側上一頁，按住可暫停，並有轉場動畫。分別統計自己買與送人的花費：單筆最高、消費最密集的一天、每月消費走勢與單月購買數量複合圖、角色或送禮對象排行、商品類別、運費最多的月份。">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0;background:#0b0813;font-family:system-ui,-apple-system,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+body{display:grid;place-items:center}
+#st{position:relative;width:min(100vw,440px);height:min(100dvh,880px);overflow:hidden;background:#111;color:#fff;user-select:none;touch-action:manipulation}
+@media(min-width:500px){#st{border-radius:24px}}
+.pb{position:absolute;z-index:10;top:calc(env(safe-area-inset-top,0px) + 10px);left:10px;right:10px;display:flex;gap:4px}
+.pb i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.3);overflow:hidden}
+.pb b{display:block;height:100%;width:0;background:#fff}
+.pb .d b{width:100%}
+.pb .a b{animation:fill 7s linear forwards}
+.pause .pb .a b{animation-play-state:paused}
+@keyframes fill{to{width:100%}}
+.sl{position:absolute;inset:0;padding:calc(env(safe-area-inset-top,0px) + 44px) 24px calc(env(safe-area-inset-bottom,0px) + 28px);display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.sl.r{animation:inR .45s cubic-bezier(.2,.8,.2,1) both}
+.sl.l{animation:inL .45s cubic-bezier(.2,.8,.2,1) both}
+.sl.o{animation:out .35s ease both;pointer-events:none}
+@keyframes inR{from{opacity:0;transform:translateX(70px) scale(.97)}}
+@keyframes inL{from{opacity:0;transform:translateX(-70px) scale(.97)}}
+@keyframes out{to{opacity:0;transform:scale(1.04)}}
+.sl>*{animation:up .6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(22px)}}
+.kk{font-size:14px;letter-spacing:.12em;opacity:.85;margin-bottom:10px}
+h1{font-size:96px;margin:0;line-height:1}
+h2{font-size:26px;margin:0 0 14px}
+.big{font-size:60px;font-weight:800;line-height:1.1;margin:6px 0}
+.mid{font-size:40px;font-weight:800;margin:4px 0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chips span{background:rgba(255,255,255,.2);padding:5px 14px;border-radius:99px;font-size:14px}
+.hint{opacity:.75;font-size:14px;margin-top:18px;line-height:1.8}
+.row{display:flex;gap:10px;align-items:center;padding:6px 0;border-top:1px solid rgba(255,255,255,.18);font-size:14px}
+.row em{font-style:normal;width:22px;font-weight:800;opacity:.8}
+.row div{flex:1;min-width:0}
+.row b{display:block;font-weight:600;overflow:hidden;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical}
+.row small{opacity:.7;font-size:12px}
+.row u{text-decoration:none;font-weight:800}
+.hb{height:9px;background:rgba(255,255,255,.2);border-radius:9px;overflow:hidden;margin-top:5px}
+.hb u{display:block;height:100%;background:#fff;border-radius:9px;transform-origin:left;animation:gw 1s .4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes gw{from{transform:scaleX(0)}}
+.bl{margin:12px 0}.bl p{display:flex;justify-content:space-between;margin:0;font-size:15px}.bl small{opacity:.7}
+.leg{display:flex;gap:16px;font-size:13px;opacity:.85;margin-top:12px}
+.leg span{display:flex;align-items:center;gap:6px}
+.leg i{display:inline-block;width:14px;height:3px;background:#fff;border-radius:2px}
+.leg b{display:inline-block;width:10px;height:10px;background:rgba(255,255,255,.45);border-radius:2px}
+@keyframes gh{from{transform:scaleY(0)}}
+.bar-u{transform-box:fill-box;transform-origin:bottom;animation:gh .8s .35s cubic-bezier(.2,.8,.2,1) both}
+.ln{stroke-dasharray:1;animation:dr 1.5s .5s ease both}
+@keyframes dr{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<div id="st"><div class="pb" id="pb"></div></div>
+<script>
+const D={"self": {"count": 137, "ship": 3102, "sm": [490, 305, 288, 676, 803, 539], "top": [{"n": "NOEMIE", "r": "喜拿", "a": 790, "s": 38.0, "m": 11, "d": 29, "c": "娃娃", "p": "噗浪", "rec": []}, {"n": "飛耳", "r": "喜拿", "a": 750, "s": 38.0, "m": 10, "d": 30, "c": "娃娃", "p": "Threads", "rec": []}, {"n": "4周年", "r": "ヒースクリフ", "a": 729, "s": 16.0, "m": 10, "d": 8, "c": "立牌/壓克力板", "p": "噗浪", "rec": []}, {"n": "4周年", "r": "シノ", "a": 729, "s": 16.0, "m": 10, "d": 8, "c": "立牌/壓克力板", "p": "噗浪", "rec": []}, {"n": "小戴拿", "r": "爆豪", "a": 700, "s": 38.0, "m": 10, "d": 29, "c": "娃娃", "p": "噗浪", "rec": []}, {"n": "衣服", "r": "其他", "a": 610, "s": 38.0, "m": 10, "d": 19, "c": "其他", "p": "Threads", "rec": []}, {"n": "ちびぐるみ 訓練服(2)", "r": "東主従", "a": 600, "s": 38.0, "m": 11, "d": 15, "c": "娃娃", "p": "噗浪", "rec": []}, {"n": "ちびぐるみ 訓練服", "r": "ヒースクリフ", "a": 500, "s": 48.0, "m": 9, "d": 21, "c": "娃娃", "p": "噗浪", "rec": []}, {"n": "東主從4周年特典小卡(2)+徽章(2)+元師徒、利凱5.5周年票卡(3)", "r": "まほやく", "a": 500, "s": 48.0, "m": 11, "d": 11, "c": "其他", "p": "噗浪", "rec": []}, {"n": "月花妖異譚", "r": "ファウスト", "a": 512, "s": 19.0, "m": 7, "d": 24, "c": "立牌/壓克力板", "p": "噗浪", "rec": []}], "days": [{"m": 10, "d": 28, "n": 9, "a": 591, "names": ["好朋友愛心扣", "盲抽刀", "徽章套掛飾"]}, {"m": 10, "d": 19, "n": 6, "names": ["學院風針織四件套", "革命組一周年(3)", "シノ火膠漆"]}, {"m": 8, "d": 2, "n": 6, "names": ["狐狸迴紋針", "樹徹貼紙", "樹徹-夏 愛心"]}], "months": [{"h": 46, "n": 19}, {"h": 17, "n": 11}, {"h": 22, "n": 9}, {"h": 100, "n": 37}, {"h": 73, "n": 24}, {"h": 40, "n": 37}], "rank": [["ヒースクリフ", 100, 18], ["喜拿", 84, 12], ["谷美", 80, 32], ["シノ", 47, 9], ["爆豪", 43, 9]], "cats": [["娃娃", 100, 11], ["立牌/壓克力板", 94, 12], ["其他", 71, 22], ["徽章", 32, 12], ["谷美", 30, 16]], "plats": [["噗浪", 0, 46], ["未填", 0, 42], ["Threads", 0, 37], ["交易社", 0, 12]], "mi": 3, "m0": 7}, "gift": {"count": 52, "ship": 1326, "sm": [44, 177, 0, 668, 349, 89], "top": [{"n": "大隻布丁狗", "r": "送人", "s": 38.0, "m": 10, "d": 27, "c": "娃娃", "p": "Threads", "rec": []}, {"n": "布丁狗包包+娃娃(2)", "r": "送人", "s": 38.0, "m": 10, "d": 27, "c": "其他", "p": "Threads", "rec": []}, {"n": "宮雙掌心(2)", "r": "送人", "s": 58.0, "m": 10, "d": 3, "c": "娃娃", "p": "噗浪", "rec": []}, {"n": "穿衣服布丁狗", "r": "送人", "s": 38.0, "m": 10, "d": 24, "c": "娃娃", "p": "Threads", "rec": []}, {"n": "黑研貓咪徽章套(2)", "r": "送人", "s": 38.0, "m": 12, "d": 4, "c": "谷美", "p": "未填", "rec": []}], "days": [{"m": 10, "d": 28, "n": 4, "names": ["愛心布丁狗", "天官賜福畫板", "蜂樂"]}, {"m": 10, "d": 24, "n": 4, "names": ["牡蠣", "穿衣服布丁狗", "繪名"]}, {"m": 10, "d": 21, "n": 3, "names": ["崩鐵同人印章 白厄", "布丁狗大頭", "布丁狗圓滾滾"]}], "months": [{"h": 7, "n": 3}, {"h": 22, "n": 5}, {"h": 0, "n": 0}, {"h": 100, "n": 26}, {"h": 44, "n": 12}, {"h": 18, "n": 6}], "rank": [["郁善", 100, 11], ["空氣", 64, 7], ["月落", 36, 4], ["阿楓", 36, 4], ["思妤", 36, 4]], "cats": [["娃娃", 100, 11], ["其他", 55, 7], ["立牌/壓克力板", 40, 4], ["徽章", 40, 6], ["谷美", 27, 3]], "plats": [["Threads", 0, 36], ["未填", 0, 9], ["噗浪", 0, 7]], "mi": 3, "m0": 7, "sent": 56}};
+const E=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const N=n=>Number(n).toLocaleString("en-US");
+const P={self:[["#6d3df5","#ff6fa5"],["#1e3a8a","#7c3aed"],["#0f766e","#6366f1"],["#be185d","#7c3aed"],["#0369a1","#14b8a6"],["#7c2d12","#db2777"],["#4338ca","#06b6d4"]],
+gift:[["#ea580c","#db2777"],["#b45309","#e11d48"],["#0f766e","#ca8a04"],["#c026d3","#f97316"],["#be123c","#f59e0b"],["#0e7490","#f97316"],["#a21caf","#fb7185"],["#7c3aed","#fb923c"]]};
+const bg=p=>"linear-gradient(160deg,"+p[0]+","+p[1]+")";
+const cu=n=>'<span class="cu" data-n="'+n+'">0</span>';
+const bars=(l,np)=>{const m=Math.max(...l.map(x=>x[1]),1);return l.map(x=>'<div class="bl"><p><span>'+E(x[0])+(np===2||!x[2]?'':' <small>'+x[2]+' 筆</small>')+'</span>'+(np===2?'<b>'+x[2]+' 筆</b>':np?'':'<b>$'+N(x[1])+'</b>')+'</p><div class="hb"><u style="width:'+x[1]/m*100+'%"></u></div></div>').join("")};
+function combo(d){
+ const W=340,H=225,px=24,pt=24,pb=26,L=d.months.length;
+ const step=(W-2*px)/(L-1),bw=26;
+ const xs=i=>px+i*step;
+ const ys=v=>H-pb-(v/100)*(H-pb-pt);
+ const maxN=Math.max(...d.months.map(m=>m.n),1);
+ const grid=[0,1,2,3].map(j=>{const y=pt+j*(H-pb-pt)/3;return '<line x1="'+(px-10)+'" x2="'+(W-px+10)+'" y1="'+y+'" y2="'+y+'" stroke="#fff" stroke-opacity=".16"/>'}).join("");
+ const rects=d.months.map((m,i)=>{
+  const pct=m.n/maxN*100;
+  const bh=(pct/100)*(H-pb-pt);
+  const y=H-pb-bh;
+  const isMx=m.n===maxN;
+  return '<rect class="bar-u" x="'+(xs(i)-bw/2).toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+bw+'" height="'+Math.max(bh,2).toFixed(1)+'" rx="5" fill="#fff" fill-opacity="'+(isMx?.42:.2)+'"/>'
+        +'<text x="'+xs(i).toFixed(1)+'" y="'+(y-5).toFixed(1)+'" fill="#fff" fill-opacity="'+(isMx?.95:.7)+'" font-size="10.5" font-weight="'+(isMx?700:400)+'" text-anchor="middle">'+m.n+'</text>';
+ }).join("");
+ const pts=d.months.map((m,i)=>xs(i).toFixed(1)+","+ys(m.h).toFixed(1));
+ const dots=d.months.map((m,i)=>{
+  const isMx=i===d.mi;
+  return (isMx?'<circle cx="'+xs(i).toFixed(1)+'" cy="'+ys(m.h).toFixed(1)+'" r="9" fill="#fff" fill-opacity=".25"/>':'')
+        +'<circle cx="'+xs(i).toFixed(1)+'" cy="'+ys(m.h).toFixed(1)+'" r="'+(isMx?5:3.5)+'" fill="#fff"/>';
+ }).join("");
+ const lb=d.months.map((m,i)=>'<text x="'+xs(i).toFixed(1)+'" y="'+(H-6)+'" fill="#fff" fill-opacity=".85" font-size="11.5" text-anchor="middle">'+(d.m0+i)+' 月</text>').join("");
+ return '<svg viewBox="0 0 '+W+' '+H+'" width="100%" style="margin-top:10px">'+grid+rects+'<polyline class="ln" pathLength="1" points="'+pts.join(" ")+'" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>'+dots+lb+'</svg>';
+}
+function group(k){
+ const d=D[k],g=k==="gift",pl=P[k],ic=g?"🎁":"🛍️",nm=g?"送人":"自己買";let n=0;
+ const mk=h=>({bg:bg(pl[n++]),h:'<div class="kk">'+ic+' '+nm+' · '+n+'/'+(g?8:7)+'</div>'+h});
+ const t=d.days[0],mi=d.mi,m0=d.m0;
+ const sm=d.sm.map((v,i)=>[(m0+i)+" 月",v,0]).sort((a,b)=>b[1]-a[1]).slice(0,3);
+ const maxN=Math.max(...d.months.map(m=>m.n),1);
+ const peakMonths=d.months.map((m,i)=>m.n===maxN?(m0+i):null).filter(Boolean);
+ const peakLabel=peakMonths.join("、")+" 月（"+(peakMonths.length>1?"各 ":"")+maxN+" 筆）";
+ 
+ return[
+ mk('<h2>'+(g?"今年送人花了":"今年為自己花了")+'</h2><div class="big">？</div><div>7–12 月含運費總額</div><div class="chips"><span>'+d.count+' 筆訂單</span><span>運費 $'+N(d.ship)+'</span></div>'),
+ mk('<h2>單筆最高消費</h2>'+d.top.map((x,i)=>'<div class="row"><em>'+(i+1)+'</em><div><b>'+E(x.n)+'</b><small>'+(g?"":E(x.r)+" · ")+x.m+'/'+x.d+' · 運費 $'+x.s+'</small></div>'+(g||x.a==null?'':'<u>$'+N(x.a)+'</u>')+'</div>').join("")),
+ mk('<h2>消費最密集的一天</h2><div class="big">'+t.m+'/'+t.d+'</div><div>一天下了 <b>'+t.n+'</b> 筆'+(g?"":"，共 $"+N(t.a))+'</div>'+(g?"":'<div class="hint">包含 '+t.names.map(E).join("、")+(t.n>3?" 等":"")+'</div>')+'<div class="chips">'+d.days.slice(1).map(x=>'<span>'+x.m+'/'+x.d+' · '+x.n+' 筆</span>').join("")+'</div>'),
+ mk('<h2>每月消費與購買走勢</h2><div class="chips" style="margin-top:0"><span>花費最高 '+(m0+mi)+' 月</span><span>購買最多 '+peakLabel+'</span></div>'+combo(d)+'<div class="leg"><span><i></i>消費金額走勢</span><span><b></b>購買筆數</span></div>'),
+ mk('<h2>'+(g?"最常送禮的對象":"最燒錢的角色／作品")+'</h2>'+bars(d.rank,2)),
+ ...(g?[mk('<div class="mid" style="font-size:42px">共送出 '+cu(d.sent)+' 份東西</div>')]:[]),
+ mk('<h2>最愛的商品類別</h2>'+bars(d.cats,1)),
+ mk('<h2>運費最多的月份</h2><div class="mid">共 $'+cu(d.ship)+'</div><div style="margin-top:12px">'+bars(sm)+'</div><div class="hint">最常交易：'+d.plats.slice(0,2).map(x=>E(x[0])).join("、")+'</div>')];
+}
+const S=[{bg:"linear-gradient(160deg,#7c3aed,#ec4899 60%,#f59e0b)",h:'<div class="kk">YEAR IN REVIEW · 7–12月</div><h1>2025</h1><h2>年度花費回顧</h2><div class="hint">點右側下一頁，左側回上一頁<br>按住可暫停</div>'},
+ ...group("self"),...group("gift"),
+ {bg:"linear-gradient(160deg,#111827,#7c3aed)",h:'<div class="kk">THE END</div><h2>2025 一共花了</h2><div class="big">？</div><div class="chips"><span>自己買 ？</span><span>送人 ？</span></div><div class="hint">點一下重新播放</div>'}];
+const st=document.getElementById("st"),pb=document.getElementById("pb");
+pb.innerHTML=S.map(()=>"<i><b></b></i>").join("");
+let idx=-1,held=0;
+function go(i,dir){
+ if(i>=S.length)i=0;if(i<0)i=0;
+ const old=st.querySelector(".sl:not(.o)"),el=document.createElement("div");
+ el.className="sl "+(dir<0?"l":"r");el.style.background=S[i].bg;el.innerHTML=S[i].h;
+ [...el.children].forEach((c,j)=>c.style.animationDelay=(j*.08+.1)+"s");
+ if(old){old.className="sl o";setTimeout(()=>old.remove(),380)}
+ st.appendChild(el);idx=i;
+ [...pb.children].forEach((b,j)=>{b.className=j<i?"d":j===i&&i<S.length-1?"a":j===i?"d":"";});
+ const a=pb.children[i];a.firstChild.onanimationend=()=>go(idx+1,1);
+ el.querySelectorAll(".cu").forEach(c=>{const t=+c.dataset.n,s=performance.now();(function f(now){const p=Math.min((now-s)/1100,1);c.textContent=N(Math.round(t*(1-Math.pow(1-p,3))));if(p<1)requestAnimationFrame(f)})(s)});
+}
+let t0=0;
+st.addEventListener("pointerdown",e=>{t0=Date.now();st.classList.add("pause")});
+st.addEventListener("pointerup",e=>{st.classList.remove("pause");if(Date.now()-t0<250){const r=st.getBoundingClientRect();(e.clientX-r.left)<r.width*.35?go(idx-1,-1):go(idx+1,1)}});
+st.addEventListener("pointercancel",()=>st.classList.remove("pause"));
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key===" ")go(idx+1,1);if(e.key==="ArrowLeft")go(idx-1,-1)});
+go(0,1);
+</script>
+</body>
+</html>
